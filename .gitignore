@@ -1,0 +1,24 @@
+# The program itself: the build lines in README.md make it.
+*.prg
+*.d64
+*.d71
+*.d81
+*.crt
+*.t64
+*.tap
+*.p00
+*.vsf
+*.zip
+
+# What else KickAssembler writes, and KickAssembler.
+*.sym
+*.dbg
+*.vs
+*.source.txt
+*.class
+*.log
+/main.bin
+ByteDump.txt
+*.jar
+KickAss.cfg
+.source.txt
