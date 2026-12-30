@@ -2,6 +2,7 @@
 // Graphics, text and music
 
 .segment Resources1
+#import "../assets/shapes-scenery.asm"
 #import "../assets/sprites.asm"
 
 .segment Resources2

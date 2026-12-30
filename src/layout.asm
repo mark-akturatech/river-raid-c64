@@ -36,8 +36,7 @@
 .segmentdef RiverObjects7 [start=$A117]  // data__bank_tank_x_pos_list; fixed: cartridge memory
 .segmentdef Score3 [start=$A125]         // data__object_points_list; fixed: cartridge memory
 .segmentdef Common2 [start=$A136]        // data__unused_scenery_ptr_list; fixed: cartridge memory
-.segmentdef River9 [start=$A146]         // data__scenery_shape_width_3; fixed: cartridge memory
-.segmentdef Resources1 [start=$A42E]     // data__sprite_bridge; fixed: cartridge memory
+.segmentdef Resources1 [start=$A146]     // data__scenery_shape_width_3; fixed: cartridge memory
 .segmentdef Common3 [start=$AA38]        // data__sprite_record_end_list; fixed: cartridge memory
 .segmentdef Display3 [start=$AA3B]       // data__object_sprite_color_list; fixed: cartridge memory
 .segmentdef Common4 [start=$AA6B]        // flag__is_object_double_width_list; fixed: cartridge memory
@@ -55,9 +54,9 @@
 .eval SEGMENTS += "RiverObjects2,GameFlow5,Score1,GameFlow6,Score2,"
 .eval SEGMENTS += "RiverObjects3,Display2,River5,RiverObjects4,Sound,River6,"
 .eval SEGMENTS += "GameFlow7,RiverObjects5,River7,GameFlow8,RiverObjects6,"
-.eval SEGMENTS += "River8,RiverObjects7,Score3,Common2,River9,Resources1,"
-.eval SEGMENTS += "Common3,Display3,Common4,Display4,Resources2,GameFlow9,"
-.eval SEGMENTS += "Resources3,GameFlow10,Resources4"
+.eval SEGMENTS += "River8,RiverObjects7,Score3,Common2,Resources1,Common3,"
+.eval SEGMENTS += "Display3,Common4,Display4,Resources2,GameFlow9,Resources3,"
+.eval SEGMENTS += "GameFlow10,Resources4"
 #if !RUN
 *=$8000
 .segmentout [segments=SEGMENTS]
