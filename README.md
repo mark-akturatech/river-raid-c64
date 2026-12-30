@@ -43,7 +43,9 @@ The first line gives the cartridge's memory, and the second puts it into an emul
 
 The program itself is not in the repository: the build lines make it.
 
-To check a build of the unchanged source, run `java -jar KickAss.jar main.asm -o main.prg`. SHA-256 of `main.prg`: `d233505911d97de1ce317cc5f98398bb689237cd55f826265e20736b695c10a4`
+To check your build, run `java -jar KickAss.jar main.asm -o main.prg`:
+
+SHA-256 of `main.prg` from the unchanged source: `d233505911d97de1ce317cc5f98398bb689237cd55f826265e20736b695c10a4`
 
 ## The source
 

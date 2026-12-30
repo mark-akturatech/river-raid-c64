@@ -418,9 +418,9 @@ store_row_first_character:
 unpack_game_graphics:
     // Unpack the game's graphics into video memory. Each block of the list starts with the address it goes to and its
     // length in bytes; $FF in place of an address ends the list.
-    lda #<common.data__sprite_bridge
+    lda #<data__sprite_bridge
     sta ptr__init_data_lo
-    lda #>common.data__sprite_bridge
+    lda #>data__sprite_bridge
     sta ptr__init_data_hi
 next_graphics_block:
     ldy #$00

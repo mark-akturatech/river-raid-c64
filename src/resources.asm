@@ -2,6 +2,9 @@
 // Graphics, text and music
 
 .segment Resources1
+#import "../assets/sprites.asm"
+
+.segment Resources2
 
 //----------------------------------------------------------------------------------------------------------------------
 // 56 multicolor characters of 8 bytes, copied into the status area's character set as codes $A0 to $D7.
@@ -27,7 +30,7 @@ data__status_area_char_list:
 data__status_area_screen:
     .import binary "../assets/screen-status-area.bin"
 
-.segment Resources2
+.segment Resources3
 
 //----------------------------------------------------------------------------------------------------------------------
 // 65 hires characters of 8 bytes, copied to the start of the title's character set as codes $00 to $40. Code $00 is the
@@ -88,5 +91,5 @@ data__title_screen:
     title_text("     THEN PRESS F3 TO SELECT OPTION     ")
     title_text("                                        ")
 
-.segment Resources3
+.segment Resources4
 #import "../assets/sprites-title-activision.asm"

@@ -17,8 +17,8 @@
 *.source.txt
 *.class
 *.log
-/main.bin
 ByteDump.txt
 *.jar
 KickAss.cfg
 .source.txt
+/main.bin
