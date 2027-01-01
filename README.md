@@ -89,6 +89,7 @@ SHA-256 of `main.prg` from the unchanged source: `d233505911d97de1ce317cc5f98398
 | --- | --- | --- |
 | Title | River Raid | shown by the program |
 | Author | Carol Shaw (adapted by Micro Projects Engineering) | [published sources](#published-sources) |
+| Music | None, only sound effects; nobody is credited for those | [published sources](#published-sources) |
 | Publisher | Activision | shown by the program |
 | Year | 1984 | shown by the program |
 
