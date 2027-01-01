@@ -71,7 +71,7 @@ SHA-256 of `main.prg` from the unchanged source: `d233505911d97de1ce317cc5f98398
 | Page | What it holds |
 | --- | --- |
 | [WORKINGS.md](docs/WORKINGS.md) | how the program works, system by system, with its sound and data formats |
-| [INTERESTING.md](docs/INTERESTING.md) | tricks, tables worth changing, unused content |
+| [INTERESTING.md](docs/INTERESTING.md) | developer characteristics, tricks, tables worth changing, unused content |
 | [BUGS.md](docs/BUGS.md) | bugs in the original program and how each was tested |
 | [CHEATS.md](docs/CHEATS.md) | memory changes that change the program, tested on an emulator |
 | [TERMINOLOGY.md](docs/TERMINOLOGY.md) | the words the source and the docs use |
